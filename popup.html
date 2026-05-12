@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daily RSS Reader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="nav-buttons">
+      <button id="showAddFeed">Add Feed</button>
+      <button id="showFeeds">News</button>
+    </div>
+
+    <div id="addFeedSection" class="section active">
+      <h1>Add RSS Feed</h1>
+      <div class="add-feed">
+        <input type="text" id="rssUrlInput" placeholder="Paste RSS URL here">
+        <button id="addRssButton">Add</button>
+      </div>
+      <div id="rssFeedsList" class="rss-feeds-list"></div>
+    </div>
+
+    <div id="feedContentSection" class="section">
+      <h1>News Feed</h1>
+      <button id="refreshFeedsButton" class="refresh-button">Refresh</button>
+      <div id="loadingIndicator" class="loading-indicator">Loading articles...</div>
+      <div id="errorIndicator" class="error-indicator" style="display:none;"></div>
+      <div id="feedContent" class="feed-content"></div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Daily RSS Reader",
+  "version": "1.0.0",
+  "description": "RSS feed reader with daily grouping and persistent feed management.",
+  "permissions": [
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
